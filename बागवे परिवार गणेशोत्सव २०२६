@@ -1,0 +1,1556 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>बागवे परिवार गणेशोत्सव २०२६</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:"Noto Sans Devanagari","Nirmala UI",Arial,sans-serif;
+  background:#fff7e5;
+  color:#54210d;
+}
+
+/* ================= HEADER ================= */
+
+header{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:1000;
+  text-align:center;
+  padding:13px 10px;
+
+  background:rgba(72,17,4,.96);
+
+  color:#ffd96b;
+  font-size:18px;
+  font-weight:bold;
+
+  box-shadow:0 3px 15px rgba(0,0,0,.35);
+}
+
+
+/* ================= HERO ================= */
+
+.hero{
+
+  min-height:100vh;
+
+  padding:105px 18px 60px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+
+  position:relative;
+  overflow:hidden;
+
+  background:
+  radial-gradient(
+    circle at 50% 38%,
+    rgba(255,248,205,1) 0%,
+    rgba(255,211,91,.95) 20%,
+    rgba(224,105,16,.96) 45%,
+    rgba(128,35,7,.98) 70%,
+    #320b03 100%
+  );
+
+  box-shadow:
+  inset 0 0 120px rgba(255,214,80,.35);
+}
+
+
+/* Golden Border */
+
+.hero::before{
+
+  content:"";
+
+  position:absolute;
+
+  inset:18px;
+
+  border:
+  2px solid rgba(255,220,120,.8);
+
+  border-radius:25px;
+
+  box-shadow:
+
+  0 0 25px rgba(255,215,100,.4),
+
+  inset 0 0 35px rgba(255,215,100,.2);
+
+  pointer-events:none;
+}
+
+
+/* Decorative Top */
+
+.hero::after{
+
+  content:"🪔   ✦   ॐ   ✦   🪔";
+
+  position:absolute;
+
+  top:82px;
+
+  left:0;
+  right:0;
+
+  text-align:center;
+
+  font-size:24px;
+
+  letter-spacing:8px;
+
+  color:#ffd96b;
+
+  opacity:.7;
+
+  text-shadow:
+  0 0 10px #ffd86b,
+  0 0 25px rgba(255,200,50,.7);
+
+  pointer-events:none;
+}
+
+
+.hero-content{
+
+  width:100%;
+
+  max-width:850px;
+
+  position:relative;
+
+  z-index:5;
+}
+
+
+/* Main Heading */
+
+.hero h1{
+
+  font-size:
+  clamp(34px,8vw,68px);
+
+  color:#7c1707;
+
+  text-shadow:
+  2px 2px 0 #ffd86b,
+  0 0 15px rgba(255,230,130,.5);
+
+  margin-bottom:8px;
+}
+
+
+.subtitle{
+
+  font-size:
+  clamp(22px,5vw,36px);
+
+  color:#fff6ce;
+
+  font-weight:bold;
+
+  text-shadow:
+  0 2px 8px rgba(0,0,0,.4);
+}
+
+
+/* ================= GANPATI ================= */
+
+.ganpati{
+
+  width:min(78vw,410px);
+
+  height:min(78vw,410px);
+
+  margin:25px auto;
+
+  border-radius:50%;
+
+  border:8px solid #ffd86b;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  background:
+
+  radial-gradient(
+    circle,
+    #fff7c9 0%,
+    #f2b83e 50%,
+    #a63b0b 80%
+  );
+
+  box-shadow:
+
+  0 0 25px #ffe58d,
+
+  0 0 55px rgba(255,210,80,.8),
+
+  inset 0 0 30px rgba(255,255,255,.35);
+
+  overflow:hidden;
+}
+
+
+.ganpati-placeholder{
+
+  font-size:125px;
+
+  filter:
+  drop-shadow(0 5px 5px rgba(80,20,0,.5));
+}
+
+
+.ganpati img{
+
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+}
+
+
+/* ================= FAMILY ================= */
+
+.family{
+
+  color:white;
+
+  font-size:30px;
+
+  font-weight:900;
+
+  text-shadow:
+  0 2px 10px rgba(0,0,0,.5);
+}
+
+
+/* ================= COUNTDOWN ================= */
+
+.countdown{
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:9px;
+
+  flex-wrap:wrap;
+
+  margin:23px 0;
+}
+
+
+.time{
+
+  min-width:75px;
+
+  padding:10px;
+
+  background:
+
+  linear-gradient(
+    145deg,
+    #781f08,
+    #4b0d03
+  );
+
+  border:
+  1px solid #f7d16e;
+
+  border-radius:13px;
+
+  color:#ffd76b;
+
+  box-shadow:
+  0 5px 15px rgba(0,0,0,.35);
+}
+
+
+.time b{
+
+  display:block;
+
+  font-size:25px;
+}
+
+
+.time small{
+
+  color:white;
+}
+
+
+/* ================= BUTTON ================= */
+
+.btn{
+
+  display:inline-block;
+
+  padding:14px 27px;
+
+  background:
+  linear-gradient(
+    135deg,
+    #ffe27b,
+    #eeb334
+  );
+
+  color:#641807;
+
+  border-radius:30px;
+
+  text-decoration:none;
+
+  font-weight:bold;
+
+  box-shadow:
+  0 5px 15px rgba(0,0,0,.3);
+
+  transition:.3s;
+}
+
+
+.btn:hover{
+
+  transform:
+  translateY(-3px)
+  scale(1.03);
+}
+
+
+/* ================= PETALS ================= */
+
+.petal{
+
+  position:absolute;
+
+  top:-30px;
+
+  font-size:24px;
+
+  animation:
+  fall linear infinite;
+
+  opacity:.85;
+
+  z-index:2;
+}
+
+
+@keyframes fall{
+
+  0%{
+
+    transform:
+    translateY(-30px)
+    rotate(0deg);
+
+  }
+
+  100%{
+
+    transform:
+    translateY(110vh)
+    rotate(360deg);
+
+  }
+
+}
+
+
+/* ================= SECTIONS ================= */
+
+section{
+
+  padding:75px 18px;
+}
+
+
+.title{
+
+  text-align:center;
+
+  color:#8b260d;
+
+  font-size:32px;
+
+  margin-bottom:30px;
+}
+
+
+.title::after{
+
+  content:"";
+
+  display:block;
+
+  width:80px;
+
+  height:4px;
+
+  background:#e4a529;
+
+  margin:10px auto;
+
+  border-radius:5px;
+}
+
+
+/* ================= WELCOME ================= */
+
+#welcome{
+
+  background:
+
+  linear-gradient(
+    180deg,
+    #fffaf0,
+    #fff0c8
+  );
+}
+
+
+.welcome{
+
+  max-width:850px;
+
+  margin:auto;
+
+  text-align:center;
+
+  line-height:2;
+
+  font-size:18px;
+}
+
+
+.welcome p{
+
+  margin-bottom:17px;
+}
+
+
+.invite{
+
+  font-weight:bold;
+
+  color:#7b2109;
+
+  font-size:20px;
+}
+
+
+/* ================= PROGRAM ================= */
+
+.table-box{
+
+  max-width:900px;
+
+  margin:auto;
+
+  overflow-x:auto;
+}
+
+
+table{
+
+  width:100%;
+
+  border-collapse:collapse;
+
+  background:white;
+
+  box-shadow:
+  0 5px 20px rgba(0,0,0,.15);
+
+  border-radius:15px;
+
+  overflow:hidden;
+}
+
+
+th{
+
+  background:
+  linear-gradient(
+    135deg,
+    #82250a,
+    #541205
+  );
+
+  color:#ffd76b;
+
+  padding:15px;
+}
+
+
+td{
+
+  padding:14px;
+
+  text-align:center;
+
+  border-bottom:
+  1px solid #efd7ae;
+}
+
+
+tr:nth-child(even){
+
+  background:#fff1ce;
+}
+
+
+/* ================= PHOTO GALLERY ================= */
+
+.gallery{
+
+  max-width:1000px;
+
+  margin:auto;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(210px,1fr));
+
+  gap:18px;
+}
+
+
+.photo-card{
+
+  background:white;
+
+  border-radius:15px;
+
+  overflow:hidden;
+
+  box-shadow:
+  0 5px 18px rgba(0,0,0,.15);
+
+  transition:.3s;
+}
+
+
+.photo-card:hover{
+
+  transform:
+  translateY(-5px);
+
+  box-shadow:
+  0 10px 25px rgba(0,0,0,.2);
+}
+
+
+.photo-placeholder{
+
+  height:220px;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  background:
+
+  linear-gradient(
+    135deg,
+    #ffe9a8,
+    #d8791d
+  );
+
+  font-size:65px;
+}
+
+
+.photo-card p{
+
+  text-align:center;
+
+  padding:12px;
+
+  font-weight:bold;
+}
+
+
+/* ================= VIDEO ================= */
+
+.videos{
+
+  max-width:900px;
+
+  margin:auto;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(280px,1fr));
+
+  gap:20px;
+}
+
+
+.video-placeholder{
+
+  height:220px;
+
+  background:
+
+  linear-gradient(
+    135deg,
+    #421207,
+    #1d0602
+  );
+
+  color:#ffd76b;
+
+  border-radius:15px;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  text-align:center;
+
+  font-size:22px;
+
+  font-weight:bold;
+
+  box-shadow:
+  0 5px 18px rgba(0,0,0,.2);
+}
+
+
+/* ================= CONTACT ================= */
+
+#contact{
+
+  background:
+  linear-gradient(
+    180deg,
+    #fff0c8,
+    #fffaf0
+  );
+}
+
+
+.contact{
+
+  max-width:700px;
+
+  margin:auto;
+
+  background:white;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  text-align:center;
+
+  line-height:2;
+
+  box-shadow:
+  0 5px 20px rgba(0,0,0,.15);
+}
+
+
+.contact-buttons{
+
+  margin-top:20px;
+}
+
+
+.whatsapp{
+
+  display:inline-block;
+
+  padding:13px 25px;
+
+  background:#25d366;
+
+  color:white;
+
+  border-radius:30px;
+
+  text-decoration:none;
+
+  font-weight:bold;
+
+  box-shadow:
+  0 4px 10px rgba(0,0,0,.2);
+}
+
+
+/* ================= FOOTER ================= */
+
+footer{
+
+  background:#4b1406;
+
+  color:#ffd76b;
+
+  text-align:center;
+
+  padding:30px 15px;
+
+  line-height:2;
+}
+
+
+footer strong{
+
+  color:white;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media(max-width:600px){
+
+  .hero h1{
+
+    font-size:35px;
+  }
+
+  .family{
+
+    font-size:24px;
+  }
+
+  .title{
+
+    font-size:28px;
+  }
+
+  table{
+
+    font-size:14px;
+  }
+
+  td,th{
+
+    padding:10px;
+  }
+
+  .hero::after{
+
+    font-size:19px;
+
+    letter-spacing:4px;
+  }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+🙏 बागवे परिवार गणेशोत्सव २०२६ 🙏
+
+</header>
+
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+
+<!-- Falling Flowers -->
+
+<div class="petal"
+style="left:5%;animation-duration:8s;">
+🌸
+</div>
+
+<div class="petal"
+style="left:17%;animation-duration:11s;">
+🌺
+</div>
+
+<div class="petal"
+style="left:30%;animation-duration:7s;">
+🌼
+</div>
+
+<div class="petal"
+style="left:45%;animation-duration:10s;">
+🌸
+</div>
+
+<div class="petal"
+style="left:60%;animation-duration:8s;">
+🌺
+</div>
+
+<div class="petal"
+style="left:75%;animation-duration:12s;">
+🌼
+</div>
+
+<div class="petal"
+style="left:90%;animation-duration:9s;">
+🌸
+</div>
+
+
+<div class="hero-content">
+
+
+<h1>
+
+🙏 श्री गणेशोत्सव 2026 🙏
+
+</h1>
+
+
+<div class="subtitle">
+
+श्री गणराया
+
+</div>
+
+
+<!-- Ganpati -->
+
+<div class="ganpati">
+
+<!--
+नंतर येथे तुझा गणपतीचा फोटो जोडू शकतो.
+-->
+
+<div class="ganpati-placeholder">
+
+🕉️
+
+</div>
+
+</div>
+
+
+<div class="family">
+
+🌺 बागवे परिवार 🌺
+
+</div>
+
+
+
+<!-- Countdown -->
+
+<div class="countdown">
+
+
+<div class="time">
+
+<b id="days">
+00
+</b>
+
+<small>
+दिवस
+</small>
+
+</div>
+
+
+<div class="time">
+
+<b id="hours">
+00
+</b>
+
+<small>
+तास
+</small>
+
+</div>
+
+
+<div class="time">
+
+<b id="minutes">
+00
+</b>
+
+<small>
+मिनिटे
+</small>
+
+</div>
+
+
+<div class="time">
+
+<b id="seconds">
+00
+</b>
+
+<small>
+सेकंद
+</small>
+
+</div>
+
+
+</div>
+
+
+<a
+href="#welcome"
+class="btn">
+
+🙏 दर्शनासाठी येथे क्लिक करा
+
+</a>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ================= WELCOME ================= -->
+
+<section id="welcome">
+
+
+<h2 class="title">
+
+🌺 स्वागत संदेश 🌺
+
+</h2>
+
+
+<div class="welcome">
+
+
+<p>
+
+<strong>
+गणपती बाप्पा मोरया! 🙏
+</strong>
+
+</p>
+
+
+<p>
+
+<strong>
+🙏 आपणा सर्वांना आग्रहाचे आमंत्रण 🙏
+</strong>
+
+</p>
+
+
+<p>
+
+दरवर्षीप्रमाणे आमच्या घरी
+<strong>१४ सप्टेंबर २०२६</strong>
+रोजी आपल्या लाडक्या बाप्पाचे आगमन होत आहे.
+मात्र, काही कारणास्तव यावर्षी गणरायाचे आगमन
+फक्त <strong>दीड दिवसांसाठी</strong> असणार आहे.
+
+</p>
+
+
+<p>
+
+तरी आपण सर्वांनी माझ्या विनंतीचा मान राखून
+<strong>सहकुटुंब सहपरिवार</strong>
+लाडक्या बाप्पाच्या दर्शनासाठी उपस्थित राहावे.
+तसेच तीर्थप्रसादाचा लाभ घ्यावा,
+ही नम्र विनंती.
+
+</p>
+
+
+<p>
+
+<strong>
+
+🙏 गणपती बाप्पा मोरया!
+मंगलमूर्ती मोरया! 🙏
+
+</strong>
+
+</p>
+
+
+<p class="invite">
+
+निमंत्रक:
+<strong>
+सागर शंकर बागवे
+</strong>
+
+</p>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ================= PROGRAM ================= -->
+
+<section>
+
+
+<h2 class="title">
+
+📅 कार्यक्रमाचे वेळापत्रक
+
+</h2>
+
+
+<div class="table-box">
+
+
+<table>
+
+
+<tr>
+
+<th>
+कार्यक्रम
+</th>
+
+<th>
+वेळ
+</th>
+
+</tr>
+
+
+<tr>
+
+<td>
+🌺 विराजमान
+</td>
+
+<td>
+सकाळी 9:00
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>
+🙏 सकाळची आरती
+</td>
+
+<td>
+सकाळी 9:30
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>
+🍛 महाप्रसाद
+</td>
+
+<td>
+दुपारी 1:00
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>
+🙏 संध्याकाळची आरती
+</td>
+
+<td>
+सायंकाळी 7:30
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>
+🌺 विसर्जन
+</td>
+
+<td>
+15/09/2026
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>
+🪔 विसर्जन वेळ
+</td>
+
+<td>
+संध्याकाळी 5:00
+</td>
+
+</tr>
+
+
+</table>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ================= PHOTO GALLERY ================= -->
+
+<section>
+
+
+<h2 class="title">
+
+📸 गेल्या वर्षीच्या आठवणी
+
+</h2>
+
+
+<div class="gallery">
+
+
+<div class="photo-card">
+
+<div class="photo-placeholder">
+
+📸
+
+</div>
+
+<p>
+
+गणपतीची सुंदर आठवण
+
+</p>
+
+</div>
+
+
+
+<div class="photo-card">
+
+<div class="photo-placeholder">
+
+🌸
+
+</div>
+
+<p>
+
+फुलांची सजावट
+
+</p>
+
+</div>
+
+
+
+<div class="photo-card">
+
+<div class="photo-placeholder">
+
+🪔
+
+</div>
+
+<p>
+
+दिव्यांसोबतचा गणपती
+
+</p>
+
+</div>
+
+
+
+<div class="photo-card">
+
+<div class="photo-placeholder">
+
+🙏
+
+</div>
+
+<p>
+
+बाप्पाचे सुंदर दर्शन
+
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ================= VIDEO GALLERY ================= -->
+
+<section>
+
+
+<h2 class="title">
+
+🎥 व्हिडिओ गॅलरी
+
+</h2>
+
+
+<div class="videos">
+
+
+<div class="video-placeholder">
+
+🎥<br>
+
+व्हिडिओ १
+
+</div>
+
+
+<div class="video-placeholder">
+
+🎥<br>
+
+व्हिडिओ २
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+
+<h2 class="title">
+
+📍 संपर्क आणि पत्ता
+
+</h2>
+
+
+<div class="contact">
+
+
+<p>
+
+<strong>
+🏠 बागवे निवास
+</strong>
+
+</p>
+
+
+<p>
+
+मु. पो. हुंबरट (दळवीवाडी)<br>
+
+ता. कणकवली,
+जि. सिंधुदुर्ग
+
+</p>
+
+
+<br>
+
+
+<p>
+
+📞 संपर्क क्रमांक:
+
+<strong>
+9823340922
+</strong>
+
+</p>
+
+
+<div class="contact-buttons">
+
+
+<a
+class="whatsapp"
+href="https://wa.me/919823340922"
+target="_blank">
+
+💬 WhatsApp वर संपर्क करा
+
+</a>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+
+<strong>
+
+🙏 गणपती बाप्पा मोरया! 🙏
+
+</strong>
+
+
+<br>
+
+मंगलमूर्ती मोरया!
+
+
+<br><br>
+
+
+बागवे परिवार गणेशोत्सव २०२६
+
+
+<br>
+
+
+निमंत्रक:
+
+<strong>
+सागर शंकर बागवे
+</strong>
+
+
+</footer>
+
+
+
+<script>
+
+
+/* ================= COUNTDOWN ================= */
+
+const targetDate =
+new Date(
+"September 14, 2026 09:00:00"
+).getTime();
+
+
+function countdown(){
+
+
+const now =
+new Date().getTime();
+
+
+const difference =
+targetDate - now;
+
+
+if(difference <= 0){
+
+document.getElementById("days").innerHTML="00";
+
+document.getElementById("hours").innerHTML="00";
+
+document.getElementById("minutes").innerHTML="00";
+
+document.getElementById("seconds").innerHTML="00";
+
+return;
+
+}
+
+
+const days =
+Math.floor(
+difference /
+(1000*60*60*24)
+);
+
+
+const hours =
+Math.floor(
+(difference %
+(1000*60*60*24)) /
+(1000*60*60)
+);
+
+
+const minutes =
+Math.floor(
+(difference %
+(1000*60*60)) /
+(1000*60)
+);
+
+
+const seconds =
+Math.floor(
+(difference %
+(1000*60)) /
+1000
+);
+
+
+document.getElementById("days").innerHTML =
+String(days).padStart(2,"0");
+
+
+document.getElementById("hours").innerHTML =
+String(hours).padStart(2,"0");
+
+
+document.getElementById("minutes").innerHTML =
+String(minutes).padStart(2,"0");
+
+
+document.getElementById("seconds").innerHTML =
+String(seconds).padStart(2,"0");
+
+
+}
+
+
+countdown();
+
+setInterval(
+countdown,
+1000
+);
+
+
+
+/* ================= EXTRA PETALS ================= */
+
+function createPetal(){
+
+
+const petal =
+document.createElement("div");
+
+
+petal.className =
+"petal";
+
+
+const flowers = [
+
+"🌸",
+"🌺",
+"🌼",
+"🪷"
+
+];
+
+
+petal.innerHTML =
+flowers[
+Math.floor(
+Math.random()*flowers.length
+)
+];
+
+
+petal.style.left =
+Math.random()*100+"%";
+
+
+petal.style.animationDuration =
+(6+Math.random()*8)+"s";
+
+
+document
+.querySelector(".hero")
+.appendChild(petal);
+
+
+setTimeout(
+function(){
+
+petal.remove();
+
+},
+15000
+);
+
+
+}
+
+
+setInterval(
+createPetal,
+700
+);
+
+
+</script>
+
+
+</body>
+
+</html>
